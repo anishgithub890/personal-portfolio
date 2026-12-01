@@ -1,5 +1,5 @@
 # Anish Mahato
-Full-Stack & AI Engineer | Backend Systems | AI Agents
+Full-Stack Engineer | Backend Systems
 
 Dubai, UAE | +971 50 857 2468 | anishgithub890@gmail.com | [LinkedIn](https://www.linkedin.com/in/anishpabe/) | [GitHub](https://github.com/anishgithub890) | [Portfolio](https://anishnp.vercel.app/)
 
@@ -21,7 +21,7 @@ Full Stack Software Engineer with 5 years of experience delivering enterprise an
 ### CASABOT - AI HOME
 **Full Stack Engineer** | Dubai, UAE | Feb 2026 - Present
 
-- Deliver enterprise-grade customer and system integrator portals with end-to-end ownership, earning recognition from the CEO.
+- Collaborate with product designers to deliver polished, enterprise-grade customer and integrator portals, owning frontend delivery from design concepts through development and release; recognized by the CEO.
 - Resolve partner and client support tickets, turning technical findings and feedback into product improvements.
 - Build event-driven automation and LLM tool execution with RabbitMQ workers, bounded retries, and reconciliation.
 - Contribute to autonomous AI Home automation with learned device patterns, sensor context, and user approval.
@@ -33,11 +33,11 @@ Full Stack Software Engineer with 5 years of experience delivering enterprise an
 ### Chaturvedi Software House LLC
 **Full Stack Engineer** | Dubai, UAE | 2024 - Jan 2026
 
+- Led TallyPrime ERP engineering and team coordination across up to seven client departments, diagnosing business issues and delivering end-to-end solutions directly to stakeholders.
+- Integrated TallyPrime with eCommerce and CRM for finance and inventory automation; optimized APIs with Redis/Socket.io and collaborated with the mobile team on app development.
 - Designed multi-tenant HRMS/CRM with company isolation, 100+ permissions, 200+ REST endpoints, and a 100+ table schema.
 - Owned real estate CRM frontend, backend gateways, hosting, and on-premises client deployments, including AI matching, bulk imports, and Bayut/PropertyFinder integrations.
-- Delivered Fincore RMS contracts, payments, KYC, and maintenance workflows with 55+ reusable components and 15+ master-data modules.
-- Built ERP finance/inventory APIs; optimized data access with Redis, indexing, and pagination, and added Socket.io updates.
-- Collaborated directly with real estate owners and the CEO to understand issues and improve CRM workflows.
+- Delivered Fincore RMS contracts, payments, KYC, and maintenance workflows with 105+ reusable components and 15+ master-data modules.
 
 ### Channakya Software Private Limited
 **Software Engineer** | Kathmandu, Nepal | Oct 2022 - Nov 2023

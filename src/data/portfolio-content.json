@@ -2,7 +2,7 @@
   "hero": {
     "greeting": "Hello, I'm",
     "name": "Anish Mahato",
-    "title": "Full-Stack & AI Engineer | Backend Systems | AI Agents",
+    "title": "Full-Stack Engineer | Backend Systems",
     "description": "I build enterprise SaaS, AI agents, and connected-home automation, owning products from system design through deployment and partner support.",
     "buttons": {
       "primary": "Learn More",
@@ -11,10 +11,10 @@
   },
   "about": {
     "title": "About Me",
-    "subtitle": "Full-stack and AI engineering with end-to-end product ownership",
+    "subtitle": "Full-stack engineering with end-to-end product ownership",
     "personalInfo": {
       "whoIAm": "Full Stack Software Engineer with 5 years of experience delivering enterprise and AI products, with end-to-end ownership in startup environments.",
-      "journey": "At CASABOT, I contribute to voice/chat agents, adaptive home automation, enterprise portals, and connected hospitality workflows. My earlier work spans multi-tenant SaaS, real estate CRM, ERP systems, and on-premises client deployments.",
+      "journey": "At CASABOT, I collaborate with product designers on enterprise portals and contribute to voice/chat agents, home automation, and connected hospitality workflows. Previously, I led TallyPrime ERP delivery across up to seven client departments, integrating eCommerce and CRM platforms and collaborating with mobile developers.",
       "personal": "I work directly with clients, partners, and business leaders to understand issues, resolve engineering support tickets, and turn feedback into product improvements.",
       "nationality": "Nepal"
     },
@@ -91,7 +91,7 @@
         "startDate": "2026-02",
         "endDate": "",
         "current": true,
-        "description": "Build AI Home voice/chat agents, adaptive automation, and connected services, alongside enterprise customer and system integrator portals.",
+        "description": "Build enterprise portals with the product design team, alongside AI Home voice/chat agents, automation, and connected hospitality services.",
         "technologies": [
           "Python",
           "TypeScript",
@@ -106,7 +106,7 @@
           "Grafana"
         ],
         "achievements": [
-          "Deliver enterprise-grade customer and system integrator portals with end-to-end ownership, earning recognition from the CEO.",
+          "Collaborate with product designers to deliver polished, enterprise-grade customer and integrator portals, owning frontend delivery from design concepts through development and release; recognized by the CEO.",
           "Resolve partner and client support tickets, turning technical findings and feedback into product improvements.",
           "Build event-driven automation and LLM tool execution with RabbitMQ workers, bounded retries, and reconciliation.",
           "Contribute to autonomous AI Home automation with learned device patterns, sensor context, and user approval.",
@@ -123,8 +123,9 @@
         "startDate": "2024",
         "endDate": "2026-01",
         "current": false,
-        "description": "Owned enterprise SaaS and real estate CRM delivery across frontend, backend, hosting, and client deployments, working directly with owners and the CEO.",
+        "description": "Led TallyPrime ERP engineering across client departments and delivered integrated enterprise SaaS, real estate CRM, and mobile-connected workflows.",
         "technologies": [
+          "TallyPrime ERP",
           "Next.js",
           "React",
           "Node.js",
@@ -135,11 +136,11 @@
           "RBAC"
         ],
         "achievements": [
+          "Led TallyPrime ERP engineering and team coordination across up to seven client departments, diagnosing business issues and delivering end-to-end solutions directly to stakeholders.",
+          "Integrated TallyPrime with eCommerce and CRM for finance and inventory automation; optimized APIs with Redis/Socket.io and collaborated with the mobile team on app development.",
           "Designed multi-tenant HRMS/CRM with company isolation, 100+ permissions, 200+ REST endpoints, and a 100+ table schema.",
           "Owned real estate CRM frontend, backend gateways, hosting, and on-premises client deployments, including AI matching, bulk imports, and Bayut/PropertyFinder integrations.",
-          "Delivered Fincore RMS contracts, payments, KYC, and maintenance workflows with 55+ reusable components and 15+ master-data modules.",
-          "Built ERP finance/inventory APIs; optimized data access with Redis, indexing, and pagination, and added Socket.io updates.",
-          "Collaborated directly with real estate owners and the CEO to understand issues and improve CRM workflows."
+          "Delivered Fincore RMS contracts, payments, KYC, and maintenance workflows with 105+ reusable components and 15+ master-data modules."
         ]
       },
       {
@@ -419,7 +420,7 @@
   "footer": {
     "brand": {
       "initials": "AM",
-      "tagline": "Full-Stack & AI Engineer | Backend Systems | AI Agents"
+      "tagline": "Full-Stack Engineer | Backend Systems"
     },
     "contact": {
       "email": "anishgithub890@gmail.com",
@@ -461,8 +462,8 @@
     },
     "opening": "I bring 5 years of experience delivering enterprise and AI products, with end-to-end ownership in startup environments.",
     "body": [
-      "At CASABOT, I contribute to voice/chat agents, adaptive home automation, and enterprise portals. My delivery of customer and system integrator portals earned recognition from the CEO. I also resolve partner and client engineering issues and turn their feedback into product improvements.",
-      "My experience spans system design, event-driven services, AI knowledge grounding and evaluations, secure authentication, and cloud operations. Previously, I owned real estate CRM frontend and backend delivery, hosting, and on-premises deployments, working directly with real estate owners and the CEO."
+      "At CASABOT, I collaborate with product designers to deliver enterprise-grade customer and integrator portals, owning frontend delivery from concept through release. This work earned recognition from the CEO. I also contribute to voice/chat agents, home automation, and connected hospitality services, and turn partner and client feedback into product improvements.",
+      "Previously, I led TallyPrime ERP engineering and team coordination across up to seven client departments, delivering end-to-end solutions and integrating eCommerce and CRM platforms. My work also spans real estate CRM, HRMS, mobile-team collaboration, and on-premises deployments. I bring hands-on experience in system design, AI guardrails and evaluations, secure authentication, and cloud operations."
     ],
     "closing": "Please find my CV attached for your consideration. I welcome the opportunity to discuss how my experience aligns with your engineering needs.",
     "signature": {

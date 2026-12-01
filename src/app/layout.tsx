@@ -18,9 +18,8 @@ export const metadata: Metadata = {
   description,
   keywords: [
     'Anish Mahato',
-    'Full-Stack & AI Engineer',
+    'Full-Stack Engineer',
     'Backend Systems',
-    'AI Agents',
     'System Design',
     'Next.js',
     'React',

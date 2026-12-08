@@ -3,7 +3,7 @@
     "greeting": "Hello, I'm",
     "name": "Anish Mahato",
     "title": "Full-Stack Engineer | Backend Systems",
-    "description": "I build enterprise SaaS, AI agents, and connected-home automation, owning products from system design through deployment and partner support.",
+    "description": "I build enterprise portals, backend systems, and ERP and platform integrations, owning products from design concept and system design through deployment and partner support.",
     "buttons": {
       "primary": "Learn More",
       "secondary": "Get In Touch"
@@ -82,7 +82,7 @@
   },
   "experience": {
     "title": "Work Experience",
-    "subtitle": "Building reliable products across AI home automation, cloud operations, SaaS, and real estate platforms",
+    "subtitle": "Building reliable products across enterprise portals, AI home automation, ERP integrations, SaaS, and real estate platforms",
     "jobs": [
       {
         "company": "CASABOT - AI HOME",
@@ -194,7 +194,7 @@
   },
   "skills": {
     "title": "My Skills",
-    "subtitle": "Tools and practices I use across product delivery, AI services, integrations, and production operations.",
+    "subtitle": "Tools and practices I use across product delivery, backend services, ERP and platform integrations, and production operations.",
     "categories": {
       "frontend": [
         {
@@ -358,6 +358,8 @@
       ]
     },
     "otherSkills": [
+      "TallyPrime ERP",
+      "eCommerce / CRM Integrations",
       "RabbitMQ",
       "Background Workers",
       "Bounded Retries",
@@ -490,6 +492,24 @@
       "name": "CASABOT Admin / Integrator Portals",
       "description": "Role-based administration, fleet management, gateway diagnostics, and device commissioning.",
       "bullets": []
+    },
+    {
+      "name": "HRMS & CRM",
+      "description": "Multi-tenant employee and sales operations with company isolation, permissions, and real-time workflows.",
+      "bullets": [],
+      "link": "https://github.com/anishgithub890/hrms-module"
+    },
+    {
+      "name": "Property Operations",
+      "description": "Property, tenancy, contracts, payments, and maintenance management.",
+      "bullets": [],
+      "link": "https://github.com/anishgithub890/realestate"
+    },
+    {
+      "name": "Fincore POS",
+      "description": "Retail invoicing, returns, receipts, customer credit, and inventory integration.",
+      "bullets": [],
+      "link": "https://github.com/anishgithub890/billing-pos-nextjs"
     }
   ]
 }

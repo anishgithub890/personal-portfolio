@@ -161,7 +161,7 @@ export interface CoverLetterContent {
 }
 
 export interface PortfolioContent {
-  projects: Array<{ name: string; description: string; bullets: string[] }>;
+  projects: Array<{ name: string; description: string; bullets: string[]; link?: string }>;
   hero: HeroContent;
   about: AboutContent;
   experience: ExperienceContent;

@@ -210,15 +210,26 @@ export default function Home() {
 
         <Reveal id="projects" className="section-card mt-8">
           <p className="section-kicker">Selected Work</p>
-          <h2 className="section-title mt-4">Products I help build at CASABOT</h2>
+          <h2 className="section-title mt-4">Products and public engineering projects</h2>
           <div className="mt-10 divide-y divide-white/10">
             {getAllContent().projects.map((project, index) => (
               <article key={project.name} className="grid min-w-0 gap-5 py-8 lg:grid-cols-[3rem_1fr_1.2fr]">
-                <span className="font-mono text-sm text-primary">0{index + 1}</span>
+                <span className="font-mono text-sm text-primary">{String(index + 1).padStart(2, "0")}</span>
                 <h3 className="max-w-sm text-xl font-medium tracking-tight text-white">{project.name}</h3>
                 <div>
                 {project.description && <p className="mt-3 text-sm leading-7 text-muted-foreground">{project.description}</p>}
                 {project.bullets.length > 0 && <ul className="mt-3 list-disc space-y-2 pl-4 text-sm leading-7 text-muted-foreground">{project.bullets.map((bullet) => <li key={bullet}>{bullet}</li>)}</ul>}
+                {project.link && (
+                  <a
+                    href={project.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-4 inline-flex items-center gap-2 text-sm font-medium text-primary transition-colors hover:text-white"
+                  >
+                    View on GitHub
+                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  </a>
+                )}
                 </div>
               </article>
             ))}

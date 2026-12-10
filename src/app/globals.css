@@ -123,6 +123,31 @@
     @apply relative min-h-screen;
   }
 
+  .portfolio-splash {
+    animation: portfolio-splash-exit 740ms ease-out both;
+  }
+
+  .portfolio-splash-line {
+    transform-origin: left;
+    animation: portfolio-splash-line 440ms ease-out both;
+  }
+
+  @keyframes portfolio-splash-exit {
+    0%, 60% {
+      opacity: 1;
+    }
+
+    100% {
+      opacity: 0;
+      visibility: hidden;
+    }
+  }
+
+  @keyframes portfolio-splash-line {
+    from { transform: scaleX(0); }
+    to { transform: scaleX(1); }
+  }
+
   .grid-shell {
     background-image:
       linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),

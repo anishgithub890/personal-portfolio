@@ -47,6 +47,17 @@ export default function Home() {
 
   return (
     <div className="relative overflow-x-hidden">
+      <div aria-hidden="true" className="portfolio-splash pointer-events-none fixed inset-0 z-[80] hidden place-items-center bg-background motion-safe:grid">
+        <div className="grid justify-items-center gap-4">
+          {/* <span className="grid h-16 w-16 place-items-center rounded-full border border-primary/50 bg-primary/10 text-2xl font-semibold text-primary">
+            {hero.name[0]}
+          </span> */}
+          <p className="font-[Georgia,serif] text-[32px] font-bold italic leading-none text-foreground">Anish</p>
+          <div className="h-px w-24 overflow-hidden bg-white/15">
+            <div className="portfolio-splash-line h-full bg-primary" />
+          </div>
+        </div>
+      </div>
       <div className="pointer-events-none fixed inset-0 bg-[linear-gradient(115deg,rgba(47,224,177,0.08),transparent_24%,rgba(255,255,255,0.04)_58%,transparent_76%)] [mask-image:linear-gradient(to_bottom,transparent,black_240px)]" />
       <div className="mx-auto max-w-7xl px-4 pb-12 pt-14 max-[359px]:pt-12 sm:px-6 md:px-8 md:pb-16 lg:pt-12">
         <section id="home" className="hero-shell relative overflow-hidden max-[359px]:py-4 lg:flex lg:min-h-[calc(100svh-3rem)] lg:flex-col">

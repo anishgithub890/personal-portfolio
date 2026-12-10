@@ -2,6 +2,7 @@
 
 import { Github, Linkedin, Mail, MessageCircle } from 'lucide-react';
 import Link from 'next/link';
+import { getHeroContent } from '@/lib/portfolio-content';
 
 const socialLinks = [
   { label: 'GitHub', href: 'https://github.com/anishgithub890', icon: Github },
@@ -11,14 +12,15 @@ const socialLinks = [
 ];
 
 export default function Footer() {
+  const { name, title } = getHeroContent();
   const currentYear = new Date().getFullYear();
 
   return (
     <footer className="border-t border-white/10 bg-black/20">
       <div className="mx-auto flex max-w-7xl flex-col gap-6 px-4 py-8 text-sm text-muted-foreground sm:px-6 md:px-8 lg:flex-row lg:items-center lg:justify-between">
         <div>
-          <p className="font-medium text-white">Anish Mahato</p>
-          <p className="mt-1">Full stack engineer building thoughtful, fast, production-ready web products.</p>
+          <p className="font-medium text-white">{name}</p>
+          <p className="mt-1">{title}</p>
         </div>
 
         <div className="flex flex-wrap items-center gap-3">

@@ -1,7 +1,6 @@
 import Image from "next/image";
 import {
   ArrowRight,
-  BrainCircuit,
   Code2,
   Cpu,
   Database,
@@ -14,8 +13,17 @@ import Footer from "@/components/Footer";
 import { CountUp, HoverLift, Reveal, SkillMeter } from "@/components/MotionPrimitives";
 import { getAllContent, getAboutContent, getExperienceContent, getHeroContent, getSkillsContent } from "@/lib/portfolio-content";
 
+const monthYear = new Intl.DateTimeFormat("en", {
+  month: "short",
+  year: "numeric",
+  timeZone: "UTC",
+});
+
 function formatDuration(startDate: string, endDate: string, current: boolean) {
-  return `${startDate} - ${current ? "Present" : endDate}`;
+  const formatDate = (date: string) =>
+    date.length === 7 ? monthYear.format(new Date(date)) : date;
+
+  return `${formatDate(startDate)} - ${current ? "Present" : formatDate(endDate)}`;
 }
 
 function formatCategoryLabel(category: string) {
@@ -35,107 +43,73 @@ export default function Home() {
 
   const featuredExperience = experience.jobs.slice(0, 4);
   const serviceCards = Object.values(about.services);
-  const heroHighlights = [
-    { label: "AI Home", value: "CASABOT", icon: BrainCircuit },
-    { label: "Cloud Ops", value: "AWS / EC2", icon: ServerCog },
-    { label: "Data", value: "DocumentDB", icon: Database },
-  ];
   const capabilityIcons = [Code2, ServerCog, Database, Cpu];
 
   return (
     <div className="relative overflow-x-hidden">
       <div className="pointer-events-none fixed inset-0 bg-[linear-gradient(115deg,rgba(47,224,177,0.08),transparent_24%,rgba(255,255,255,0.04)_58%,transparent_76%)] [mask-image:linear-gradient(to_bottom,transparent,black_240px)]" />
-      <div className="mx-auto max-w-7xl px-4 pb-12 pt-24 sm:px-6 md:px-8 md:pb-16 lg:pt-12">
-        <section id="home" className="hero-shell relative overflow-hidden">
-          <div className="relative grid gap-12 xl:grid-cols-[1.4fr_0.8fr] xl:items-center">
-            <Reveal>
-              <p className="section-kicker mb-8">Independent thinking. End-to-end engineering.</p>
+      <div className="mx-auto max-w-7xl px-4 pb-12 pt-14 max-[359px]:pt-12 sm:px-6 md:px-8 md:pb-16 lg:pt-12">
+        <section id="home" className="hero-shell relative overflow-hidden max-[359px]:py-4 lg:grid lg:min-h-[calc(100svh-3rem)] lg:content-center">
+          <div className="relative grid gap-6 max-[359px]:gap-4 sm:gap-8 lg:grid-cols-[1.35fr_1fr] lg:items-center xl:gap-12">
+            <div>
+              <p className="section-kicker mb-5 max-[359px]:mb-3">Dubai, UAE</p>
 
-              <h1 className="max-w-4xl text-balance text-4xl font-semibold leading-[0.96] text-white sm:text-6xl xl:text-8xl">
+              <h1 className="text-balance text-4xl font-semibold leading-none text-white sm:text-6xl lg:text-5xl xl:text-7xl">
                 {hero.name}
-                <span className="mt-6 block max-w-3xl text-2xl font-normal leading-tight text-white/60 sm:text-3xl xl:text-4xl">
+                <span className="mt-4 block text-xl font-normal leading-tight text-white/75 sm:text-2xl xl:text-3xl">
                   {hero.title}
                 </span>
               </h1>
 
-              <p className="mt-7 max-w-2xl text-base leading-8 text-muted-foreground sm:text-lg">
+              <p className="mt-4 max-w-lg text-base leading-relaxed text-muted-foreground max-[359px]:hidden sm:text-lg">
                 {hero.description}
               </p>
 
-              <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-                <Button asChild size="lg" className="rounded-full px-7">
-                  <a href="#contact">
-                    Let&apos;s Work Together
-                    <ArrowRight className="h-4 w-4" />
+              <div className="mt-6 flex flex-wrap items-center gap-2 max-[359px]:mt-4 sm:gap-3">
+                <Button asChild size="lg" className="rounded-full px-5">
+                  <a href="#projects">
+                    View Work
+                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
                   </a>
+                </Button>
+                <Button asChild size="lg" variant="outline" className="rounded-full px-5">
+                  <a href="#contact">Get In Touch</a>
                 </Button>
               </div>
 
-              <div className="mt-10 grid gap-4 sm:grid-cols-3">
-                {about.stats.slice(0, 3).map((stat) => (
-                  <HoverLift key={stat.label} className="metric-card">
-                    <p className="font-[var(--font-ibm-plex-mono)] text-xs uppercase tracking-[0.22em] text-muted-foreground">
-                      {stat.label}
-                    </p>
-                    <p className="mt-3 text-2xl font-semibold text-white">
-                      <CountUp value={stat.value} />
-                    </p>
-                  </HoverLift>
+              <dl className="mt-6 grid max-w-md grid-cols-[1.5fr_1fr] gap-3 max-[359px]:mt-4">
+                {about.stats.slice(0, 2).map((stat) => (
+                  <div key={stat.label} className="metric-card flex flex-col">
+                    <dt className="text-sm leading-snug text-muted-foreground">{stat.label}</dt>
+                    <dd className="-order-1 mb-1 text-3xl font-semibold tabular-nums text-white">{stat.value}</dd>
+                  </div>
                 ))}
-              </div>
-            </Reveal>
+              </dl>
+            </div>
 
-            <Reveal delay={0.12} className="relative mx-auto w-full max-w-md">
-              <div className="portrait-card relative overflow-hidden">
-                <div className="mb-5 flex items-center justify-between gap-4 border-b border-white/15 pb-4">
-                  <div>
-                    <p className="text-sm font-medium text-white">
-                      Currently building
-                    </p>
-                    <p className="text-xs text-muted-foreground">
-                      CASABOT - AI HOME, privacy-first automation, and
-                      intelligent workflows
-                    </p>
-                  </div>
-                  <span className="h-3 w-3 rounded-full bg-primary shadow-[0_0_18px_rgba(47,224,177,0.9)]" />
-                </div>
-                <div className="relative aspect-[4/5] overflow-hidden rounded-lg">
-                  <Image
-                    src="/thumbnail_profile.png"
-                    alt="Anish Mahato portrait"
-                    fill
-                    priority
-                    className="object-cover"
-                    sizes="(max-width: 768px) 100vw, 420px"
-                  />
-                  <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/78 via-black/20 to-transparent p-5">
-                    <p className="text-sm font-medium text-white">
-                      Production-minded engineer
-                    </p>
-                    <p className="mt-1 text-xs text-white/65">
-                      Interfaces, APIs, cloud ops, and product polish.
-                    </p>
-                  </div>
-                </div>
-                <div className="mt-4 grid gap-3 sm:grid-cols-3">
-                  {heroHighlights.map((item) => {
-                    const Icon = item.icon;
-                    return (
-                      <div
-                        key={item.label}
-                        className="min-w-0 border-t border-white/15 py-3"
-                      >
-                        <Icon className="h-4 w-4 text-primary" />
-                        <p className="mt-3 text-[10px] uppercase tracking-[0.18em] text-muted-foreground">
-                          {item.label}
-                        </p>
-                        <p className="mt-1 text-sm text-white">{item.value}</p>
-                      </div>
-                    );
-                  })}
-                </div>
+            <article className="flex w-full max-w-lg items-center gap-4 rounded-[26px] border border-white/10 bg-white/[0.03] p-3 max-[359px]:py-2 sm:gap-5 sm:p-4 lg:max-w-md lg:flex-col lg:items-stretch lg:justify-self-end">
+              <div className="relative h-24 w-20 shrink-0 overflow-hidden rounded-xl max-[359px]:hidden sm:h-32 sm:w-28 lg:h-64 lg:w-full">
+                <Image
+                  src="/thumbnail_profile.png"
+                  alt="Anish Mahato portrait"
+                  fill
+                  priority
+                  className="object-cover object-[center_53%]"
+                  sizes="(min-width: 1024px) 416px, (min-width: 640px) 112px, 80px"
+                />
               </div>
-            </Reveal>
+              <div className="min-w-0 lg:px-1 lg:pb-1">
+                <h2 className="text-sm font-medium text-white sm:text-base">
+                  CASABOT Hotel Voice &amp; Chat Concierge
+                </h2>
+                <p className="mt-2 text-xl font-semibold tabular-nums text-primary sm:text-2xl" aria-label="From 3.7 seconds to about 0.6 seconds">
+                  3.7s → ~0.6s
+                </p>
+                <p className="mt-1 text-xs leading-relaxed text-muted-foreground sm:text-sm">
+                  Peak guest acknowledgement time in a 2,000-request simulation.
+                </p>
+              </div>
+            </article>
           </div>
         </section>
 

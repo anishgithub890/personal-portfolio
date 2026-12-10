@@ -49,10 +49,12 @@ export default function Home() {
     <div className="relative overflow-x-hidden">
       <div className="pointer-events-none fixed inset-0 bg-[linear-gradient(115deg,rgba(47,224,177,0.08),transparent_24%,rgba(255,255,255,0.04)_58%,transparent_76%)] [mask-image:linear-gradient(to_bottom,transparent,black_240px)]" />
       <div className="mx-auto max-w-7xl px-4 pb-12 pt-14 max-[359px]:pt-12 sm:px-6 md:px-8 md:pb-16 lg:pt-12">
-        <section id="home" className="hero-shell relative overflow-hidden max-[359px]:py-4 lg:grid lg:min-h-[calc(100svh-3rem)] lg:content-center">
-          <div className="relative grid gap-6 max-[359px]:gap-4 sm:gap-8 lg:grid-cols-[1.35fr_1fr] lg:items-center xl:gap-12">
+        <section id="home" className="hero-shell relative overflow-hidden max-[359px]:py-4 lg:flex lg:min-h-[calc(100svh-3rem)] lg:flex-col">
+          <div className="relative grid gap-6 max-[359px]:gap-4 sm:gap-8 lg:my-auto lg:grid-cols-[1.35fr_1fr] lg:items-center xl:gap-12">
             <div>
-              <p className="section-kicker mb-5 max-[359px]:mb-3">Dubai, UAE</p>
+              <p className="section-kicker mb-5 max-[359px]:mb-3 max-[359px]:text-[10px] max-[359px]:tracking-[0.03em]">
+                Independent thinking. End-to-end engineering.
+              </p>
 
               <h1 className="text-balance text-4xl font-semibold leading-none text-white sm:text-6xl lg:text-5xl xl:text-7xl">
                 {hero.name}
@@ -87,29 +89,37 @@ export default function Home() {
               </dl>
             </div>
 
-            <article className="flex w-full max-w-lg items-center gap-4 rounded-[26px] border border-white/10 bg-white/[0.03] p-3 max-[359px]:py-2 sm:gap-5 sm:p-4 lg:max-w-md lg:flex-col lg:items-stretch lg:justify-self-end">
-              <div className="relative h-24 w-20 shrink-0 overflow-hidden rounded-xl max-[359px]:hidden sm:h-32 sm:w-28 lg:h-64 lg:w-full">
-                <Image
-                  src="/thumbnail_profile.png"
-                  alt="Anish Mahato portrait"
-                  fill
-                  priority
-                  className="object-cover object-[center_53%]"
-                  sizes="(min-width: 1024px) 416px, (min-width: 640px) 112px, 80px"
-                />
+            <div className="w-full min-w-0 max-w-lg lg:max-w-md lg:justify-self-end">
+              <div className="mb-3 flex items-start gap-3 px-1 max-[359px]:mb-2">
+                <span className="mt-1 h-3 w-3 shrink-0 rounded-full bg-primary shadow-[0_0_18px_rgba(47,224,177,0.9)]" aria-hidden="true" />
+                <div>
+                  <p className="text-sm font-medium text-white">Currently building</p>
+                  <p className="text-xs text-muted-foreground">
+                    CASABOT - AI HOME, privacy-first automation, and intelligent workflows
+                  </p>
+                </div>
               </div>
-              <div className="min-w-0 lg:px-1 lg:pb-1">
-                <h2 className="text-sm font-medium text-white sm:text-base">
-                  CASABOT Hotel Voice &amp; Chat Concierge
-                </h2>
-                <p className="mt-2 text-xl font-semibold tabular-nums text-primary sm:text-2xl" aria-label="From 3.7 seconds to about 0.6 seconds">
-                  3.7s → ~0.6s
-                </p>
-                <p className="mt-1 text-xs leading-relaxed text-muted-foreground sm:text-sm">
-                  Peak guest acknowledgement time in a 2,000-request simulation.
-                </p>
-              </div>
-            </article>
+              <article className="grid w-full grid-cols-[auto_minmax(0,1fr)] items-center gap-x-4 gap-y-3 rounded-[26px] border border-white/10 bg-white/[0.03] p-3 max-[359px]:grid-cols-1 max-[359px]:gap-y-1 max-[359px]:py-2 sm:gap-4 sm:p-4 lg:grid-cols-1">
+                <div className="relative h-24 w-20 overflow-hidden rounded-xl max-[359px]:hidden sm:h-32 sm:w-28 lg:h-64 lg:w-full">
+                  <Image
+                    src="/thumbnail_profile.png"
+                    alt="Anish Mahato portrait"
+                    fill
+                    priority
+                    className="object-cover object-[center_53%]"
+                    sizes="(min-width: 1024px) 416px, (min-width: 640px) 112px, 80px"
+                  />
+                </div>
+                <div className="min-w-0 lg:px-1 lg:pb-1">
+                  <p className="text-xl font-semibold tabular-nums text-primary sm:text-2xl" aria-label="From 3.7 seconds to about 0.6 seconds">
+                    3.7s → ~0.6s
+                  </p>
+                  <p className="mt-1 text-xs leading-relaxed text-muted-foreground sm:text-sm">
+                    Peak guest acknowledgement time for the hotel concierge in a 2,000-request simulation.
+                  </p>
+                </div>
+              </article>
+            </div>
           </div>
         </section>
 

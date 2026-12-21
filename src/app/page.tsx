@@ -38,6 +38,7 @@ function formatCategoryLabel(category: string) {
 export default function Home() {
   const hero = getHeroContent();
   const about = getAboutContent();
+  const experienceMetric = about.stats.find((stat) => stat.label === "Years of Experience");
   const skills = getSkillsContent();
   const experience = getExperienceContent();
 
@@ -90,14 +91,12 @@ export default function Home() {
                 </Button>
               </div>
 
-              <dl className="mt-6 grid max-w-md grid-cols-[1.5fr_1fr] gap-3 max-[359px]:mt-4">
-                {about.stats.slice(0, 2).map((stat) => (
-                  <div key={stat.label} className="metric-card flex flex-col">
-                    <dt className="text-sm leading-snug text-muted-foreground">{stat.label}</dt>
-                    <dd className="-order-1 mb-1 text-3xl font-semibold tabular-nums text-white">{stat.value}</dd>
-                  </div>
-                ))}
-              </dl>
+              {experienceMetric && (
+                <dl className="metric-card mt-6 flex w-fit flex-col max-[359px]:mt-4">
+                  <dt className="text-sm leading-snug text-muted-foreground">{experienceMetric.label}</dt>
+                  <dd className="-order-1 mb-1 text-3xl font-semibold tabular-nums text-white">{experienceMetric.value}</dd>
+                </dl>
+              )}
             </div>
 
             <div className="w-full min-w-0 max-w-lg lg:max-w-md lg:justify-self-end">
@@ -122,11 +121,11 @@ export default function Home() {
                   />
                 </div>
                 <div className="min-w-0 lg:px-1 lg:pb-1">
-                  <p className="text-xl font-semibold tabular-nums text-primary sm:text-2xl" aria-label="From 3.7 seconds to about 0.6 seconds">
-                    3.7s → ~0.6s
+                  <p className="text-xl font-semibold text-primary sm:text-2xl">
+                    Hotel Voice and Chat Concierge
                   </p>
                   <p className="mt-1 text-xs leading-relaxed text-muted-foreground sm:text-sm">
-                    Peak guest acknowledgement time for the hotel concierge in a 2,000-request simulation.
+                    Built real-time voice and chat for hotel guest requests.
                   </p>
                 </div>
               </article>

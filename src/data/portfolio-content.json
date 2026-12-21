@@ -50,8 +50,8 @@
     },
     "stats": [
       {
-        "label": "REST API Endpoints in HRMS & CRM",
-        "value": "200+",
+        "label": "CASABOT Portals Shipped",
+        "value": "3",
         "icon": "Code"
       },
       {
@@ -142,7 +142,7 @@
         "achievements": [
           "Led TallyPrime ERP development and coordinated the engineering team across up to seven client departments.",
           "Connected TallyPrime to e-commerce and CRM systems to automate finance and inventory work. Improved API performance with Redis caching and Socket.IO.",
-          "Designed a multi-tenant HRMS and CRM with separate company data, 100+ permissions, 200+ REST endpoints, and 100+ database tables.",
+          "Designed an HRMS and CRM that kept each company’s employee and sales data separate, with 100+ permissions to control what users could view and manage.",
           "Took a real estate CRM from frontend and backend gateways through hosting and on-site deployment. Added AI property matching, batch imports, and Bayut and PropertyFinder integrations.",
           "Built contracts, payments, KYC, and maintenance features for Fincore RMS with 105+ reusable components and 15+ master-data modules."
         ]

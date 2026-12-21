@@ -2,7 +2,7 @@
   "hero": {
     "greeting": "Hello, I'm",
     "name": "Anish Mahato",
-    "title": "Senior Full Stack Engineer | AI Platforms and Event-Driven Systems",
+    "title": "Full Stack Engineer | AI Platforms and Event-Driven Systems",
     "description": "I build SaaS portals and the services behind voice agents and automation.",
     "buttons": {
       "primary": "Learn More",
@@ -50,8 +50,8 @@
     },
     "stats": [
       {
-        "label": "API Endpoints Across HRMS, CRM & CASABOT Portals",
-        "value": "450+",
+        "label": "REST API Endpoints in HRMS & CRM",
+        "value": "200+",
         "icon": "Code"
       },
       {
@@ -106,7 +106,12 @@
           "Grafana"
         ],
         "achievements": [
-          "Led frontend and backend development of three portals from early design through release. Fixed recurring customer support issues and earned recognition from the CEO.",
+          "Led the Customer, Admin, and Integrator portals from design through launch, giving users tools to manage subscriptions, onboard gateways, commission devices, and manage fleets. Used recurring support issues to identify product fixes.",
+          "Built a partner portal workflow that gave CASABOT partners one place to request gateways and satellite devices and manage their distribution.",
+          "Independently built CASABOT's SEO-friendly official website and partnered with executive, engineering, and sales leadership to launch it.",
+          "Integrated C.A.F.E. into HiveOS so users could open automations from a link and duplicate existing flows. Built an automation review workflow showing why an automation was suggested and allowing users to approve or dismiss it.",
+          "Improved BOTIFY's multilingual voice assistant so guests could continue follow-up conversations without repeating context.",
+          "Used Firebase Cloud Messaging to send real-time notifications for gateway alerts, automation events, and subscription updates.",
           "Built customer onboarding, Chargebee subscriptions, ticketing, and a HubSpot knowledge-base chatbot. Added role-based fleet management and gateway diagnostics for admins and integrators.",
           "Migrated the database to Amazon DocumentDB while preserving about 380 existing call sites.",
           "Built RabbitMQ workers for automation and LLM tool calls, with retry limits and reconciliation for failed jobs.",
@@ -150,13 +155,7 @@
         "endDate": "2023-11",
         "current": false,
         "description": "Built banking, tourism, recruitment, and eCommerce applications across frontend and backend systems.",
-        "technologies": [
-          "Node.js",
-          "React",
-          "MySQL",
-          "MongoDB",
-          ".NET"
-        ],
+        "technologies": ["Node.js", "React", "MySQL", "MongoDB", ".NET"],
         "achievements": [
           "Built Node.js REST APIs and React interfaces for banking, tourism, and recruitment apps with MySQL and MongoDB.",
           "Contributed to a .NET e-commerce app and tested its API integrations.",
@@ -361,7 +360,11 @@
       "SQL",
       "FastAPI",
       "Bayut",
-      "PropertyFinder"
+      "PropertyFinder",
+      "Earlier: Java (Android)",
+      "Earlier: C# (.NET)",
+      "Earlier: Dart (Flutter)",
+      "Earlier: PHP (Laravel)"
     ]
   },
   "contact": {
@@ -407,7 +410,7 @@
   "footer": {
     "brand": {
       "initials": "AM",
-      "tagline": "Senior Full Stack Engineer | AI Platforms and Event-Driven Systems"
+      "tagline": "Full Stack Engineer | AI Platforms and Event-Driven Systems"
     },
     "contact": {
       "email": "anishgithub890@gmail.com",
@@ -427,18 +430,8 @@
     "copyright": "© {currentYear} Anish Mahato."
   },
   "navigation": {
-    "sections": [
-      "hero",
-      "about",
-      "skills",
-      "experience",
-      "contact"
-    ],
-    "skillTabs": [
-      "Frontend",
-      "Backend",
-      "Database"
-    ]
+    "sections": ["hero", "about", "skills", "experience", "contact"],
+    "skillTabs": ["Frontend", "Backend", "Database"]
   },
   "coverLetter": {
     "title": "Cover Letter",

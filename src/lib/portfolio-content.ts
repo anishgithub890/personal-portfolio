@@ -14,6 +14,9 @@ export const getFooterContent = () => content.footer;
 export const getNavigationContent = () => content.navigation;
 export const getCoverLetterContent = () => content.coverLetter;
 
+export const getProjects = () => content.projects;
+export const getProject = (slug: string) => content.projects.find((project) => project.slug === slug);
+
 // Get all content
 export const getAllContent = () => content;
 

@@ -1,30 +1,23 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getServerSession } from "next-auth";
 import { authOptions } from "@/lib/auth";
+import { contactSchema } from "@/lib/contact-schema";
 import { sendMessageNotification } from "@/lib/email";
 import { prisma } from "@/lib/prisma";
 
 export async function POST(request: NextRequest) {
   try {
     const session = await getServerSession(authOptions);
-    const { name, email, phoneNumber, message } = await request.json();
+    const parsed = contactSchema.safeParse(await request.json());
 
-    // Validate required fields
-    if (!name || !email || !phoneNumber || !message) {
+    if (!parsed.success) {
       return NextResponse.json(
-        { error: "Name, email, phone number, and message are required" },
+        { error: parsed.error.issues[0].message },
         { status: 400 },
       );
     }
 
-    // Validate email format
-    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    if (!emailRegex.test(email)) {
-      return NextResponse.json(
-        { error: "Invalid email format" },
-        { status: 400 },
-      );
-    }
+    const { name, email, phoneNumber, message } = parsed.data;
 
     // Save contact form data when the database is available. A transient database
     // outage should not block the primary contact flow.
@@ -54,7 +47,7 @@ export async function POST(request: NextRequest) {
         email,
         "Admin",
         "mahatoanish284@gmail.com",
-        `Contact Form Submission\nFrom: ${name} ${userType}\nPhone: ${phoneNumber}\n\nMessage:\n${message}`,
+        `Contact Form Submission\nFrom: ${name} ${userType}\nPhone: ${phoneNumber || "Not provided"}\n\nMessage:\n${message}`,
         "contact_form",
       );
     } catch (emailError) {

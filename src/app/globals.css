@@ -1,5 +1,3 @@
-@import url("https://fonts.googleapis.com/css2?family=Great+Vibes&family=JetBrains+Mono:wght@400;500;600;700&family=Sora:wght@400;500;600;700;800&display=swap");
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -7,10 +5,8 @@
 @layer base {
   :root {
     color-scheme: dark;
-    --font-space-grotesk: "Sora", "Avenir Next", "Segoe UI", sans-serif;
-    --font-ibm-plex-mono:
-      "JetBrains Mono", "SFMono-Regular", "Cascadia Code", monospace;
-    --font-signature: "Great Vibes", "Segoe Script", "Brush Script MT", cursive;
+    --font-ibm-plex-mono: var(--font-jetbrains), "SFMono-Regular", monospace;
+    --font-signature: var(--font-great-vibes), "Segoe Script", cursive;
     --background: 225 24% 8%;
     --foreground: 210 20% 96%;
     --card: 228 24% 11%;
@@ -39,7 +35,6 @@
 
   html {
     background-color: hsl(var(--background));
-    overflow-x: hidden;
     scroll-behavior: smooth;
   }
 
@@ -59,7 +54,7 @@
       ),
       linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent 30%);
     min-height: 100vh;
-    overflow-x: hidden;
+    overflow-x: clip;
     font-feature-settings: "cv02", "cv03", "cv04", "kern";
     text-rendering: optimizeLegibility;
     -webkit-tap-highlight-color: transparent;
@@ -115,6 +110,83 @@
 
   ::-webkit-scrollbar-thumb:hover {
     background: rgba(255, 255, 255, 0.24);
+  }
+}
+
+/* Portfolio workspace tokens. Prefixed so they never collide with the
+   Tailwind tokens used by the account pages. */
+:root {
+  --pf-paper: #eeece4;
+  --pf-surface: #faf8f1;
+  --pf-board: #f2efe5;
+  --pf-ink: #22231d;
+  --pf-muted: #5a5b4e;
+  --pf-line: #dbd7ca;
+  --pf-strong-line: #a19f8e;
+  --pf-accent: #d8e5ae;
+  --pf-accent-ink: #2f3a1e;
+  --pf-tint: #e9e2f1;
+  --pf-grid-line: #cfcbb6;
+  --pf-request: #a64920;
+  --pf-response: #286d57;
+  --pf-danger: #a3301f;
+  --pf-mono: var(--font-jetbrains), "SFMono-Regular", monospace;
+}
+
+:root[data-theme="dark"] {
+  --pf-paper: #1c1e1a;
+  --pf-surface: #242720;
+  --pf-board: #2a2d26;
+  --pf-ink: #f1efe4;
+  --pf-muted: #b9b9a8;
+  --pf-line: #3d4137;
+  --pf-strong-line: #747a66;
+  --pf-accent: #bdce91;
+  --pf-accent-ink: #20270f;
+  --pf-tint: #373044;
+  --pf-grid-line: #434838;
+  --pf-request: #f3ac73;
+  --pf-response: #79d4ad;
+  --pf-danger: #ffab9a;
+}
+
+html:has([data-portfolio]) {
+  color-scheme: light;
+  background-color: var(--pf-paper);
+  scrollbar-color: var(--pf-strong-line) transparent;
+}
+
+html[data-theme="dark"]:has([data-portfolio]) {
+  color-scheme: dark;
+}
+
+html:has([data-portfolio]) body {
+  background: var(--pf-paper);
+  color: var(--pf-ink);
+}
+
+html:has([data-portfolio]) ::selection {
+  background: var(--pf-accent);
+  color: var(--pf-accent-ink);
+}
+
+html:has([data-portfolio]) :focus-visible {
+  outline-color: var(--pf-ink);
+}
+
+[data-switching] * {
+  transition: none !important;
+}
+
+@media print {
+  :root,
+  :root[data-theme="dark"] {
+    --pf-paper: #fff;
+    --pf-surface: #fff;
+    --pf-board: #fff;
+    --pf-ink: #000;
+    --pf-muted: #333;
+    --pf-line: #ccc;
   }
 }
 

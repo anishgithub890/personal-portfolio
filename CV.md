@@ -26,7 +26,7 @@ Full Stack Engineer with 5+ years of experience shipping SaaS and AI products wi
 - Connected TallyPrime to e-commerce and CRM systems to automate finance and inventory work. Improved API performance with Redis caching and Socket.IO.
 - Designed a multi-tenant HRMS and CRM with separate company data, 100+ permissions, 200+ REST endpoints, and 100+ database tables.
 - Took a real estate CRM from frontend and backend gateways through hosting and on-site deployment. Added AI property matching, batch imports, and Bayut and PropertyFinder integrations.
-- Built contracts, payments, KYC, and maintenance features for Fincore RMS with 105+ reusable components and 15+ master-data modules.
+- Built contracts, payments, KYC, and maintenance features for a property management system with 105+ reusable components and 15+ master-data modules.
 
 ### Channakya Software Private Limited
 **Software Engineer** | Kathmandu, Nepal | Oct 2021 - Nov 2023

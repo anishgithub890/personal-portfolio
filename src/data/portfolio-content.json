@@ -144,7 +144,7 @@
           "Connected TallyPrime to e-commerce and CRM systems to automate finance and inventory work. Improved API performance with Redis caching and Socket.IO.",
           "Designed an HRMS and CRM that kept each company’s employee and sales data separate, with 100+ permissions to control what users could view and manage.",
           "Took a real estate CRM from frontend and backend gateways through hosting and on-site deployment. Added AI property matching, batch imports, and Bayut and PropertyFinder integrations.",
-          "Built contracts, payments, KYC, and maintenance features for Fincore RMS with 105+ reusable components and 15+ master-data modules."
+          "Built contracts, payments, KYC, and maintenance features for a property management system with 105+ reusable components and 15+ master-data modules."
         ]
       },
       {
@@ -155,7 +155,13 @@
         "endDate": "2023-11",
         "current": false,
         "description": "Built banking, tourism, recruitment, and eCommerce applications across frontend and backend systems.",
-        "technologies": ["Node.js", "React", "MySQL", "MongoDB", ".NET"],
+        "technologies": [
+          "Node.js",
+          "React",
+          "MySQL",
+          "MongoDB",
+          ".NET"
+        ],
         "achievements": [
           "Built Node.js REST APIs and React interfaces for banking, tourism, and recruitment apps with MySQL and MongoDB.",
           "Contributed to a .NET e-commerce app and tested its API integrations.",
@@ -430,8 +436,18 @@
     "copyright": "© {currentYear} Anish Mahato."
   },
   "navigation": {
-    "sections": ["hero", "about", "skills", "experience", "contact"],
-    "skillTabs": ["Frontend", "Backend", "Database"]
+    "sections": [
+      "hero",
+      "about",
+      "skills",
+      "experience",
+      "contact"
+    ],
+    "skillTabs": [
+      "Frontend",
+      "Backend",
+      "Database"
+    ]
   },
   "coverLetter": {
     "title": "Cover Letter",
@@ -453,8 +469,20 @@
   },
   "projects": [
     {
-      "name": "CASABOT AI Home - Hotel Voice and Chat Concierge",
-      "description": "",
+      "slug": "concierge",
+      "name": "Hotel Voice and Chat Concierge",
+      "shortName": "Hotel Concierge",
+      "group": "ai-home",
+      "organization": "CASABOT",
+      "featured": true,
+      "description": "Real-time guest requests, from conversation to hotel action.",
+      "scope": [
+        "Voice and text chat",
+        "Room and stay context",
+        "LLM tool calls",
+        "Room controls",
+        "Hotel services"
+      ],
       "bullets": [
         "Built real-time voice and text chat for hotel guests, with conversation history scoped to each room and stay.",
         "Used LLM tool calls to turn guest requests into room controls and hotel service actions.",
@@ -462,32 +490,137 @@
       ]
     },
     {
-      "name": "CASABOT Customer Portal",
-      "description": "Built registration, Chargebee subscriptions, gateway onboarding, support ticketing, and a HubSpot knowledge-base chatbot. Migrated to Amazon DocumentDB while preserving about 380 call sites.",
-      "bullets": []
+      "slug": "customer-portal",
+      "name": "Customer Portal",
+      "shortName": "Customer Portal",
+      "group": "ai-home",
+      "organization": "CASABOT",
+      "featured": true,
+      "description": "Registration, subscriptions, gateway onboarding, and support for CASABOT customers.",
+      "scope": [
+        "Registration",
+        "Chargebee subscriptions",
+        "Gateway onboarding",
+        "Support ticketing",
+        "HubSpot knowledge-base chatbot"
+      ],
+      "bullets": [
+        "Led the portal from design through launch, giving customers tools to manage subscriptions and onboard gateways.",
+        "Built customer onboarding, Chargebee subscriptions, support ticketing, and a HubSpot knowledge-base chatbot.",
+        "Migrated to Amazon DocumentDB while preserving about 380 existing call sites."
+      ]
     },
     {
-      "name": "CASABOT Admin / Integrator Portals",
+      "slug": "admin-portals",
+      "name": "Admin and Integrator Portals",
+      "shortName": "Admin & Integrator Portals",
+      "group": "ai-home",
+      "organization": "CASABOT",
+      "featured": true,
       "description": "Role-based administration, fleet management, gateway diagnostics, and device commissioning.",
-      "bullets": []
+      "scope": [
+        "Role-based administration",
+        "Fleet management",
+        "Gateway diagnostics",
+        "Device commissioning"
+      ],
+      "bullets": [
+        "Led both portals from design through launch, giving users tools to commission devices and manage fleets.",
+        "Added role-based fleet management and gateway diagnostics for admins and integrators."
+      ]
     },
     {
+      "slug": "hrms-crm",
       "name": "HRMS & CRM",
+      "shortName": "HRMS & CRM",
+      "group": "business",
+      "organization": "Chaturvedi Software House LLC",
+      "featured": true,
       "description": "Multi-tenant employee and sales operations with company isolation, permissions, and real-time workflows.",
-      "bullets": [],
+      "scope": [
+        "Employee operations",
+        "Sales operations",
+        "Company data isolation",
+        "100+ permissions",
+        "Real-time workflows"
+      ],
+      "bullets": [
+        "Designed an HRMS and CRM that kept each company’s employee and sales data separate.",
+        "Defined 100+ permissions to control what users could view and manage."
+      ],
       "link": "https://github.com/anishgithub890/hrms-module"
     },
     {
+      "slug": "property-operations",
       "name": "Property Operations",
+      "shortName": "Property Operations",
+      "group": "business",
+      "organization": "Chaturvedi Software House LLC",
       "description": "Property, tenancy, contracts, payments, and maintenance management.",
-      "bullets": [],
+      "scope": [
+        "Property and tenancy",
+        "Contracts",
+        "Payments",
+        "KYC",
+        "Maintenance"
+      ],
+      "bullets": [
+        "Built contracts, payments, KYC, and maintenance features for a property management system.",
+        "The system spans 105+ reusable components and 15+ master-data modules."
+      ],
       "link": "https://github.com/anishgithub890/realestate"
     },
     {
-      "name": "Fincore POS",
-      "description": "Fincore’s point-of-sale application for retail invoicing, returns, receipts, customer credit, and inventory integration.",
-      "bullets": [],
-      "link": "https://github.com/anishgithub890/billing-pos-nextjs"
+      "slug": "pos-application",
+      "name": "POS Application",
+      "shortName": "POS Application",
+      "group": "business",
+      "description": "A retail point-of-sale application for invoicing, returns, receipts, customer credit, and inventory integration.",
+      "scope": [
+        "Invoicing",
+        "Returns",
+        "Receipts",
+        "Customer credit",
+        "Inventory integration"
+      ],
+      "bullets": []
+    },
+    {
+      "slug": "forgemesh",
+      "name": "ForgeMesh",
+      "shortName": "ForgeMesh",
+      "group": "open-source",
+      "featured": true,
+      "description": "Contributed to a Python inference gateway that runs local models through Ollama.",
+      "scope": [
+        "Model routing",
+        "Capability checks",
+        "Token budgeting",
+        "Request scheduling",
+        "Admission control"
+      ],
+      "bullets": [
+        "Added rule-based model routing and task-based routing with capability checks and token budgeting.",
+        "Implemented request scheduling, queue timeouts, and token-bucket admission control."
+      ],
+      "link": "https://github.com/anishgithub890/forgemesh"
+    },
+    {
+      "slug": "whisperkey",
+      "name": "WhisperKey",
+      "shortName": "WhisperKey",
+      "group": "open-source",
+      "description": "Contributed a merged configuration validation fix to an open-source Windows dictation app.",
+      "scope": [
+        "Configuration validation",
+        "Regression tests"
+      ],
+      "bullets": [
+        "Kept defaults for out-of-range numeric settings while loading the rest of the configuration.",
+        "Added regression coverage for valid boundaries and non-finite values."
+      ],
+      "link": "https://github.com/ozkanerbatuhan/whisperkey/pull/113",
+      "linkLabel": "View the pull request"
     }
   ]
 }

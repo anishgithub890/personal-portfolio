@@ -25,6 +25,10 @@ const config: Config = {
       '2xl': '1536px',
     },
     extend: {
+      fontFamily: {
+        sans: ['var(--font-schibsted)', 'system-ui', 'sans-serif'],
+        mono: ['var(--font-jetbrains)', 'SFMono-Regular', 'monospace'],
+      },
       spacing: {
         '18': '4.5rem',
         '68': '17rem',

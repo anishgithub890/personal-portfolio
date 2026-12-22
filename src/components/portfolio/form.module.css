@@ -1,0 +1,15 @@
+.form { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 16px; max-width: 640px; }
+.wide { grid-column: 1 / -1; }
+.field label { display: block; margin-bottom: 6px; font-weight: 600; }
+.field label span { color: var(--pf-muted); font-weight: 400; }
+.field input, .field textarea { width: 100%; padding: 10px 13px; border: 1px solid var(--pf-strong-line); border-radius: 8px; background: var(--pf-board); font-size: 16px; }
+.field textarea { min-height: 170px; resize: vertical; }
+.field [aria-invalid="true"] { border-color: var(--pf-danger); }
+.error { margin-top: 6px; color: var(--pf-danger); font-size: 14px; }
+.failure { padding: 12px 14px; border: 1px solid var(--pf-danger); border-radius: 8px; color: var(--pf-danger); }
+.failure a, .privacy a { text-decoration: underline; text-underline-offset: 3px; }
+.privacy { color: var(--pf-muted); font-size: 14px; }
+.sent { align-self: start; max-width: 640px; padding: clamp(20px, 3vw, 32px); border: 1px solid var(--pf-line); border-radius: 12px; background: var(--pf-board); }
+.sent h2 { margin-top: 12px; }
+.sent p { margin: 6px 0 18px; color: var(--pf-muted); }
+@media (max-width: 520px) { .form { grid-template-columns: minmax(0, 1fr); } }

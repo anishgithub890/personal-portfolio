@@ -160,8 +160,24 @@ export interface CoverLetterContent {
   };
 }
 
+export type ProjectGroup = 'ai-home' | 'business' | 'open-source';
+
+export interface Project {
+  slug: string;
+  name: string;
+  shortName: string;
+  group: ProjectGroup;
+  organization?: string;
+  featured?: boolean;
+  description: string;
+  scope: string[];
+  bullets: string[];
+  link?: string;
+  linkLabel?: string;
+}
+
 export interface PortfolioContent {
-  projects: Array<{ name: string; description: string; bullets: string[]; link?: string }>;
+  projects: Project[];
   hero: HeroContent;
   about: AboutContent;
   experience: ExperienceContent;

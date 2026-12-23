@@ -183,7 +183,9 @@
 .searchStatus:empty { display: none; }
 
 @media (max-width: 1000px) {
+  :global(html):has(.sidebar[data-open="true"]) { overflow: hidden; }
   .bar { position: relative; z-index: 41; }
+  .workspace:has(.sidebar[data-open="true"]) .bar { position: sticky; }
   .menuButton { display: inline-flex; }
   .tabs {
     position: sticky;
@@ -206,12 +208,13 @@
   .sidebar { display: none; }
   .sidebar[data-open="true"] {
     display: block;
-    position: absolute;
+    position: fixed;
     z-index: 40;
     top: var(--bar-height);
     right: 12px;
     width: min(320px, calc(100vw - 24px));
     max-height: calc(100svh - var(--bar-height) - 12px);
+    overscroll-behavior-y: contain;
     padding: 12px;
     border: 1px solid var(--pf-line);
     border-radius: 14px;
@@ -220,7 +223,7 @@
   }
   .sidebar[data-open="true"] .index a:hover { background: var(--pf-board); }
   .sidebar[data-open="true"] .index a[aria-current] { background: var(--pf-accent); }
-  .scrim { position: fixed; inset: 0; z-index: 39; background: #1c1e1a66; }
+  .scrim { position: fixed; inset: 0; z-index: 39; background: #1c1e1a66; touch-action: none; }
 }
 
 @media (max-width: 640px) {

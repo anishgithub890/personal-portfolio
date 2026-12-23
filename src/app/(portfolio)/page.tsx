@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ArrowRight, Mail } from "lucide-react";
 import ConciergeDiagram from "@/components/portfolio/ConciergeDiagram";
 import LegacyHashRedirect from "@/components/portfolio/LegacyHashRedirect";
+import PortraitTilt from "@/components/portfolio/PortraitTilt";
 import ProjectList from "@/components/portfolio/ProjectList";
 import ResponseTime from "@/components/portfolio/ResponseTime";
 import ui from "@/components/portfolio/ui.module.css";
@@ -45,7 +46,9 @@ export default function OverviewPage() {
           </div>
         </div>
         <div className={styles.titleBlock}>
-          <Image src="/anish-portrait.jpg" alt={`Portrait of ${hero.name}`} width={800} height={1000} priority sizes="(max-width: 700px) 120px, 300px" />
+          <PortraitTilt>
+            <Image src="/anish-portrait.jpg" alt={`Portrait of ${hero.name}`} width={800} height={1000} priority sizes="(max-width: 760px) 116px, 300px" />
+          </PortraitTilt>
           <dl>
             <div data-wide><dt>Name</dt><dd>{hero.name}</dd></div>
             <div data-wide><dt>Role</dt><dd>{currentJob.position}, CASABOT</dd></div>
